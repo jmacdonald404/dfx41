@@ -1,0 +1,24 @@
+# Build
+build/
+cmake-build-*/
+out/
+
+# IDE
+.idea/
+.vscode/
+*.user
+*.suo
+*.sln
+*.vcxproj*
+*.xcodeproj/
+*.xcworkspace/
+DerivedData/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Plugin binaries
+*.vst3
+*.component
+*.aaxplugin
